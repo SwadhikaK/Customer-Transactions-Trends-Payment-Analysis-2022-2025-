@@ -146,6 +146,7 @@ However, transaction data is often scattered across different systems, time peri
 
 ## 📊 Customer Transactions Trends & Payment Analysis (2022--2025) Dashboard
 
+
 <img width="938" height="510" alt="image" src="https://github.com/user-attachments/assets/8dae77a4-095d-4a49-894c-054755364e27" />
 
 
@@ -177,9 +178,9 @@ However, transaction data is often scattered across different systems, time peri
 
 ##🚀 How to Use
 
-1.  Download the `.pbix` file\
-2.  Open in Power BI Desktop\
-3.  Apply filters to explore trends\
+1.  Download the `.pbix` file
+2.  Open in Power BI Desktop
+3.  Apply filters to explore trends
 4.  Compare banks and channels
 
 ## 👩‍💻 Author
