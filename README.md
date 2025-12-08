@@ -76,7 +76,7 @@ However, transaction data is often scattered across different systems, time peri
 2. **Data Consolidation:**  
    Combined monthly Excel sheets, removed subtotals and redundant rows.  
 
-3. **Automation (Macros):**  
+3. **Automation :**  
    Automated repetitive formatting tasks like column alignment and styling.  
 
 4. **Data Cleaning (Power Query):**  
